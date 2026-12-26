@@ -1,6 +1,6 @@
 # FlightTrace 3D aircraft assets
 
-36 compressed aircraft shells and 468 airline textures for on-demand rendering.
+36 compressed aircraft shells and 555 airline textures for on-demand rendering.
 The shell files contain a four-byte big-endian uncompressed length and a zlib-compressed F3DS mesh.
 The livery manifest maps aircraft and airline identifiers to JPEG textures.
 Use a fixed commit and verify asset digests against a trusted copy of sha256.json.
